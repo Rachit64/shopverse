@@ -1,0 +1,282 @@
+[
+  {
+    "id": "elec-001",
+    "name": "Aurora Wireless Noise-Cancelling Headphones",
+    "description": "Over-ear Bluetooth 5.3 headphones with adaptive active noise cancellation, 40h battery life, and plush memory-foam earcups. Includes USB-C fast charging and a hard travel case.",
+    "category": "Electronics",
+    "price": 8999,
+    "stock": 40,
+    "images": ["https://picsum.photos/seed/elec-001-a/700/700", "https://picsum.photos/seed/elec-001-b/700/700", "https://picsum.photos/seed/elec-001-c/700/700"],
+    "rating": 4.6
+  },
+  {
+    "id": "elec-002",
+    "name": "Pulse Smartwatch Series 6",
+    "description": "1.9\" AMOLED always-on display, SpO2 and heart-rate tracking, 100+ sport modes, 5 ATM water resistance and 14-day battery. Works with Android and iOS.",
+    "category": "Electronics",
+    "price": 4499,
+    "stock": 65,
+    "images": ["https://picsum.photos/seed/elec-002-a/700/700", "https://picsum.photos/seed/elec-002-b/700/700"],
+    "rating": 4.3
+  },
+  {
+    "id": "elec-003",
+    "name": "Nimbus 20000mAh Power Bank",
+    "description": "Ultra-fast 22.5W USB-C PD power bank with dual output, digital charge display, and airline-safe capacity. Charges a phone up to four times.",
+    "category": "Electronics",
+    "price": 1999,
+    "stock": 120,
+    "images": ["https://picsum.photos/seed/elec-003-a/700/700", "https://picsum.photos/seed/elec-003-b/700/700"],
+    "rating": 4.5
+  },
+  {
+    "id": "elec-004",
+    "name": "Volt 65W GaN Charger",
+    "description": "Compact 3-port gallium-nitride charger that powers a laptop, tablet and phone simultaneously. Foldable pins and universal 100-240V input.",
+    "category": "Electronics",
+    "price": 2499,
+    "stock": 80,
+    "images": ["https://picsum.photos/seed/elec-004-a/700/700"],
+    "rating": 4.7
+  },
+  {
+    "id": "elec-005",
+    "name": "Echo Mini Bluetooth Speaker",
+    "description": "Pocket-sized IPX7 waterproof speaker with 360° sound, deep bass radiator, and 16-hour playtime. Pair two for true stereo.",
+    "category": "Electronics",
+    "price": 2799,
+    "stock": 95,
+    "images": ["https://picsum.photos/seed/elec-005-a/700/700", "https://picsum.photos/seed/elec-005-b/700/700"],
+    "rating": 4.2
+  },
+  {
+    "id": "elec-006",
+    "name": "ClearView 1080p Webcam",
+    "description": "Full-HD webcam with auto low-light correction, dual noise-reducing mics and a privacy shutter. Plug-and-play USB for video calls and streaming.",
+    "category": "Electronics",
+    "price": 3299,
+    "stock": 50,
+    "images": ["https://picsum.photos/seed/elec-006-a/700/700"],
+    "rating": 4.1
+  },
+  {
+    "id": "book-001",
+    "name": "The Pragmatic Programmer, 20th Anniversary Edition",
+    "description": "David Thomas & Andrew Hunt's classic on pragmatic software craftsmanship, fully revised. A must-read for developers at every level.",
+    "category": "Books",
+    "price": 899,
+    "stock": 150,
+    "images": ["https://picsum.photos/seed/book-001-a/700/700"],
+    "rating": 4.8
+  },
+  {
+    "id": "book-002",
+    "name": "Designing Data-Intensive Applications",
+    "description": "Martin Kleppmann's deep dive into the architecture of reliable, scalable and maintainable systems. Covers storage, replication and distributed data.",
+    "category": "Books",
+    "price": 1150,
+    "stock": 90,
+    "images": ["https://picsum.photos/seed/book-002-a/700/700"],
+    "rating": 4.9
+  },
+  {
+    "id": "book-003",
+    "name": "Atomic Habits",
+    "description": "James Clear's proven framework for building good habits and breaking bad ones — tiny changes, remarkable results.",
+    "category": "Books",
+    "price": 499,
+    "stock": 200,
+    "images": ["https://picsum.photos/seed/book-003-a/700/700"],
+    "rating": 4.7
+  },
+  {
+    "id": "book-004",
+    "name": "Clean Code: A Handbook of Agile Software Craftsmanship",
+    "description": "Robert C. Martin's guide to writing readable, maintainable code with real-world case studies and heuristics.",
+    "category": "Books",
+    "price": 749,
+    "stock": 110,
+    "images": ["https://picsum.photos/seed/book-004-a/700/700"],
+    "rating": 4.5
+  },
+  {
+    "id": "book-005",
+    "name": "Sapiens: A Brief History of Humankind",
+    "description": "Yuval Noah Harari's sweeping exploration of how Homo sapiens came to dominate the planet. A global bestseller.",
+    "category": "Books",
+    "price": 599,
+    "stock": 130,
+    "images": ["https://picsum.photos/seed/book-005-a/700/700"],
+    "rating": 4.6
+  },
+  {
+    "id": "home-001",
+    "name": "BrewMaster Programmable Coffee Maker",
+    "description": "12-cup drip coffee maker with 24-hour programmable timer, reusable gold-tone filter, keep-warm plate and anti-drip valve.",
+    "category": "Home & Kitchen",
+    "price": 3499,
+    "stock": 45,
+    "images": ["https://picsum.photos/seed/home-001-a/700/700", "https://picsum.photos/seed/home-001-b/700/700"],
+    "rating": 4.4
+  },
+  {
+    "id": "home-002",
+    "name": "Nordic Ceramic Mug Set (4-pack)",
+    "description": "Set of four 350ml matte-glaze stoneware mugs in muted Scandinavian tones. Microwave and dishwasher safe.",
+    "category": "Home & Kitchen",
+    "price": 1299,
+    "stock": 70,
+    "images": ["https://picsum.photos/seed/home-002-a/700/700"],
+    "rating": 4.3
+  },
+  {
+    "id": "home-003",
+    "name": "AeroChef 5.5L Digital Air Fryer",
+    "description": "Oil-free air fryer with 8 presets, touch display, and a dishwasher-safe non-stick basket. Cook crispy meals with up to 90% less fat.",
+    "category": "Home & Kitchen",
+    "price": 5999,
+    "stock": 38,
+    "images": ["https://picsum.photos/seed/home-003-a/700/700", "https://picsum.photos/seed/home-003-b/700/700"],
+    "rating": 4.6
+  },
+  {
+    "id": "home-004",
+    "name": "LumenSoft LED Desk Lamp",
+    "description": "Eye-caring LED desk lamp with stepless dimming, three colour temperatures, USB charging port and a memory function.",
+    "category": "Home & Kitchen",
+    "price": 1799,
+    "stock": 85,
+    "images": ["https://picsum.photos/seed/home-004-a/700/700"],
+    "rating": 4.2
+  },
+  {
+    "id": "home-005",
+    "name": "PureAir HEPA Air Purifier",
+    "description": "True HEPA + activated carbon purifier covering up to 40 m². Whisper-quiet sleep mode and real-time air-quality indicator.",
+    "category": "Home & Kitchen",
+    "price": 7499,
+    "stock": 28,
+    "images": ["https://picsum.photos/seed/home-005-a/700/700", "https://picsum.photos/seed/home-005-b/700/700"],
+    "rating": 4.5
+  },
+  {
+    "id": "home-006",
+    "name": "ChopPro Bamboo Cutting Board",
+    "description": "Extra-large organic bamboo cutting board with juice groove and built-in compartments. Naturally antibacterial and knife-friendly.",
+    "category": "Home & Kitchen",
+    "price": 999,
+    "stock": 100,
+    "images": ["https://picsum.photos/seed/home-006-a/700/700"],
+    "rating": 4.4
+  },
+  {
+    "id": "fash-001",
+    "name": "Everyday Cotton Crew T-Shirt",
+    "description": "Premium 240 GSM combed-cotton crew tee with a relaxed fit and reinforced collar. Pre-shrunk and available in classic colours.",
+    "category": "Fashion",
+    "price": 699,
+    "stock": 180,
+    "images": ["https://picsum.photos/seed/fash-001-a/700/700", "https://picsum.photos/seed/fash-001-b/700/700"],
+    "rating": 4.3
+  },
+  {
+    "id": "fash-002",
+    "name": "Urban Canvas Backpack 22L",
+    "description": "Water-resistant canvas backpack with a padded 15.6\" laptop sleeve, USB pass-through, and anti-theft back pocket.",
+    "category": "Fashion",
+    "price": 2199,
+    "stock": 60,
+    "images": ["https://picsum.photos/seed/fash-002-a/700/700", "https://picsum.photos/seed/fash-002-b/700/700"],
+    "rating": 4.6
+  },
+  {
+    "id": "fash-003",
+    "name": "Classic Aviator Sunglasses",
+    "description": "UV400 polarised aviators with a lightweight alloy frame and scratch-resistant lenses. Includes a hard case and cleaning cloth.",
+    "category": "Fashion",
+    "price": 1499,
+    "stock": 75,
+    "images": ["https://picsum.photos/seed/fash-003-a/700/700"],
+    "rating": 4.1
+  },
+  {
+    "id": "fash-004",
+    "name": "Heritage Leather Belt",
+    "description": "Full-grain leather belt with a brushed stainless buckle. Hand-finished edges and a lifetime of everyday wear.",
+    "category": "Fashion",
+    "price": 1299,
+    "stock": 90,
+    "images": ["https://picsum.photos/seed/fash-004-a/700/700"],
+    "rating": 4.4
+  },
+  {
+    "id": "fash-005",
+    "name": "Trailhead Running Shoes",
+    "description": "Breathable knit running shoes with responsive foam midsole, grippy rubber outsole and a 8mm heel-to-toe drop.",
+    "category": "Fashion",
+    "price": 3299,
+    "stock": 55,
+    "images": ["https://picsum.photos/seed/fash-005-a/700/700", "https://picsum.photos/seed/fash-005-b/700/700"],
+    "rating": 4.5
+  },
+  {
+    "id": "sport-001",
+    "name": "FlexGrip Yoga Mat 6mm",
+    "description": "Non-slip TPE yoga mat with alignment lines, moisture resistance and a carrying strap. Eco-friendly and odour-free.",
+    "category": "Sports & Fitness",
+    "price": 1199,
+    "stock": 110,
+    "images": ["https://picsum.photos/seed/sport-001-a/700/700"],
+    "rating": 4.4
+  },
+  {
+    "id": "sport-002",
+    "name": "PowerCore Adjustable Dumbbell (Single)",
+    "description": "Space-saving adjustable dumbbell dialling from 2.5kg to 24kg. Swap weights in seconds with the secure locking mechanism.",
+    "category": "Sports & Fitness",
+    "price": 6499,
+    "stock": 30,
+    "images": ["https://picsum.photos/seed/sport-002-a/700/700", "https://picsum.photos/seed/sport-002-b/700/700"],
+    "rating": 4.6
+  },
+  {
+    "id": "sport-003",
+    "name": "HydraFlow Insulated Bottle 750ml",
+    "description": "Double-walled vacuum-insulated stainless steel bottle that keeps drinks cold for 24h or hot for 12h. Leak-proof lid.",
+    "category": "Sports & Fitness",
+    "price": 899,
+    "stock": 140,
+    "images": ["https://picsum.photos/seed/sport-003-a/700/700"],
+    "rating": 4.7
+  },
+  {
+    "id": "sport-004",
+    "name": "SprintPro Skipping Rope",
+    "description": "Adjustable steel-wire speed rope with ball-bearing handles and anti-slip grips. Perfect for HIIT and cardio.",
+    "category": "Sports & Fitness",
+    "price": 499,
+    "stock": 160,
+    "images": ["https://picsum.photos/seed/sport-004-a/700/700"],
+    "rating": 4.2
+  },
+  {
+    "id": "sport-005",
+    "name": "CoreBand Resistance Set (5-pack)",
+    "description": "Five colour-coded latex resistance bands from light to extra-heavy with a carrying pouch and workout guide.",
+    "category": "Sports & Fitness",
+    "price": 799,
+    "stock": 125,
+    "images": ["https://picsum.photos/seed/sport-005-a/700/700", "https://picsum.photos/seed/sport-005-b/700/700"],
+    "rating": 4.5
+  },
+  {
+    "id": "sport-006",
+    "name": "TrailBlaze 12L Hydration Pack",
+    "description": "Lightweight running vest with a 2L bladder, bounce-free fit, and multiple gel pockets. Ideal for trail and marathon training.",
+    "category": "Sports & Fitness",
+    "price": 2699,
+    "stock": 42,
+    "images": ["https://picsum.photos/seed/sport-006-a/700/700"],
+    "rating": 4.3
+  }
+]

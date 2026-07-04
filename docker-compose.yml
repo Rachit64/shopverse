@@ -1,0 +1,57 @@
+# Local development stack: DynamoDB Local + FastAPI backend + Next.js frontend.
+# Auth is bypassed on the backend (DEV_NO_AUTH) so product browsing and the API
+# docs work out of the box. For full sign-in / cart / checkout, set the
+# NEXT_PUBLIC_COGNITO_* values (from the deployed DataStack) in ./.env — the
+# frontend then authenticates against the real Cognito user pool.
+services:
+  dynamodb-local:
+    image: amazon/dynamodb-local:latest
+    command: "-jar DynamoDBLocal.jar -inMemory -sharedDb"
+    ports:
+      - "8001:8000"
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.dev
+    ports:
+      - "8000:8000"
+    depends_on:
+      - dynamodb-local
+    environment:
+      ENV: local
+      AWS_REGION: ap-south-1
+      AWS_ACCESS_KEY_ID: local
+      AWS_SECRET_ACCESS_KEY: local
+      DYNAMODB_ENDPOINT_URL: http://dynamodb-local:8000
+      TABLE_NAME: EcommerceTable
+      DEV_NO_AUTH: "true"
+      ALLOWED_ORIGINS: http://localhost:3000
+      RAZORPAY_KEY_ID: ${RAZORPAY_KEY_ID:-}
+      RAZORPAY_KEY_SECRET: ${RAZORPAY_KEY_SECRET:-}
+      RAZORPAY_WEBHOOK_SECRET: ${RAZORPAY_WEBHOOK_SECRET:-}
+    volumes:
+      - ./backend/app:/app/app
+    # Create + seed the local table, then run the reloading dev server.
+    command: >
+      sh -c "python -m app.seed.local_init &&
+             uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
+
+  frontend:
+    image: node:22-alpine
+    working_dir: /app
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8000
+      NEXT_PUBLIC_AWS_REGION: ap-south-1
+      NEXT_PUBLIC_COGNITO_USER_POOL_ID: ${NEXT_PUBLIC_COGNITO_USER_POOL_ID:-}
+      NEXT_PUBLIC_COGNITO_CLIENT_ID: ${NEXT_PUBLIC_COGNITO_CLIENT_ID:-}
+      NEXT_PUBLIC_RAZORPAY_KEY_ID: ${RAZORPAY_KEY_ID:-}
+      WATCHPACK_POLLING: "true"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    command: sh -c "npm install && npm run dev"

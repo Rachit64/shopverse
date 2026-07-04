@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk ls *)",
+      "Bash(rtk git *)",
+      "Bash(npm -v)",
+      "Bash(echo \"npm: $\\(npm -v\\)\")",
+      "Bash(aws --version)",
+      "Bash(echo \"aws: $\\(aws --version 2>&1\\)\")",
+      "Bash(aws sts *)",
+      "Bash(gh auth *)",
+      "Bash(git config *)"
+    ]
+  }
+}
