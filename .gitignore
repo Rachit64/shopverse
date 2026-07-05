@@ -26,6 +26,9 @@ yarn-error.log*
 cdk.out/
 .cdk.staging/
 
+# --- graphify knowledge graph output ---
+graphify-out/
+
 # --- OS / editor ---
 .DS_Store
 .idea/

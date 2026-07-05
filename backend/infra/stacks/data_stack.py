@@ -86,7 +86,21 @@ class DataStack(Stack):
                 require_symbols=False,
             ),
             account_recovery=cognito.AccountRecovery.EMAIL_ONLY,
+            # ESSENTIALS feature plan is required for choice-based (USER_AUTH)
+            # sign-in with the email one-time-code factor used by admin login.
+            feature_plan=cognito.FeaturePlan.ESSENTIALS,
             removal_policy=RemovalPolicy.DESTROY,
+        )
+
+        # Allow both the classic password factor (regular shoppers) and the
+        # email OTP factor (passwordless admin sign-in) as first-auth factors.
+        # SignInPolicy is not yet exposed on the L2 UserPool in this CDK version,
+        # so set it via an escape hatch — this deep-merges into Policies and
+        # leaves the L2-generated PasswordPolicy intact.
+        cfn_user_pool = self.user_pool.node.default_child
+        cfn_user_pool.add_property_override(
+            "Policies.SignInPolicy.AllowedFirstAuthFactors",
+            ["PASSWORD", "EMAIL_OTP"],
         )
 
         self.user_pool_client = self.user_pool.add_client(
@@ -96,6 +110,7 @@ class DataStack(Stack):
             auth_flows=cognito.AuthFlow(
                 user_password=True,
                 user_srp=True,
+                user=True,  # ALLOW_USER_AUTH — choice-based email OTP for admins
             ),
             prevent_user_existence_errors=True,
             access_token_validity=None,
