@@ -1,3 +1,4 @@
+USE - https://main.d263k4bygp9fvi.amplifyapp.com
 # Shopverse — Serverless Amazon-style E-Commerce Clone
 
 A production-oriented, fully serverless Amazon-style store built to showcase modern
